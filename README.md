@@ -12,3 +12,8 @@ usa is the top country by revenue
 rock is the top genre
 iron maiden is a top artist
 toolsused sql and github
+
+results
+usa revenue 523
+rock revenue 827
+iron maiden revenue 139
